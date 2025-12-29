@@ -39,8 +39,7 @@
 
 - Клонировать репозиторий:
 bash
-git clone https://github.com/username/irvas-windows-landing.git
-cd irvas-windows-landing
+git clone
 
 - Установить зависимости:
 npm install
